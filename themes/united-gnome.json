@@ -1,5 +1,5 @@
 {
-  "$schema": "https://zed.dev/schema/themes/v0.1.0.json",
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
   "name": "United Gnome",
   "author": "Giannis Smyrnis",
   "themes": [
@@ -142,6 +142,31 @@
             "cursor": "#96cbfe",
             "background": "#d46039",
             "selection": "#737373"
+          },
+          {
+            "cursor": "#a8ff60",
+            "background": "#a8ff60",
+            "selection": "#a8ff603d"
+          },
+          {
+            "cursor": "#ffffb6",
+            "background": "#ffffb6",
+            "selection": "#ffffb63d"
+          },
+          {
+            "cursor": "#ff73fd",
+            "background": "#ff73fd",
+            "selection": "#ff73fd3d"
+          },
+          {
+            "cursor": "#ff6c60",
+            "background": "#ff6c60",
+            "selection": "#ff6c603d"
+          },
+          {
+            "cursor": "#c6c5fe",
+            "background": "#c6c5fe",
+            "selection": "#c6c5fe3d"
           }
         ],
         "syntax": {
@@ -272,8 +297,93 @@
           },
           "variant": {
             "color": "#ffffb6"
+          },
+          "type.builtin": {
+            "color": "#ffffb6"
+          },
+          "function.method": {
+            "color": "#96cbfe"
+          },
+          "function.builtin": {
+            "color": "#96cbfe"
+          },
+          "variable.member": {
+            "color": "#96cbfe"
+          },
+          "variable.parameter": {
+            "color": "#ff6c60"
+          },
+          "selector": {
+            "color": "#ff6c60"
+          },
+          "selector.pseudo": {
+            "color": "#ff6c60"
           }
-        }
+        },
+        "terminal.ansi.background": "#1e1e1e",
+        "editor.indent_guide": "#00000000",
+        "editor.indent_guide_active": "#999999",
+        "panel.indent_guide": "#00000000",
+        "panel.indent_guide_active": "#999999",
+        "panel.indent_guide_hover": "#999999",
+        "editor.document_highlight.bracket_background": "#808080",
+        "pane_group.border": "#00000000",
+        "drop_target.border": "#82457c",
+        "element.selection_background": "#ea542150",
+        "panel.overlay_background": "#242424",
+        "panel.overlay_hover": "#383b3d",
+        "editor.hover_line_number": "#dddddd",
+        "editor.code_lens.foreground": "#cccccc",
+        "editor.debugger_active_line.background": "#11111130",
+        "search.active_match_background": "#ea542150",
+        "scrollbar.thumb.active_background": "#802e1264",
+        "minimap.thumb.background": "#a0391664",
+        "minimap.thumb.hover_background": "#802e1264",
+        "minimap.thumb.active_background": "#802e1264",
+        "minimap.thumb.border": "#00000000",
+        "editor.diff_hunk.added.background": "#1a7000",
+        "editor.diff_hunk.added.hollow_background": "#00000000",
+        "editor.diff_hunk.added.hollow_border": "#a8ff60",
+        "editor.diff_hunk.deleted.background": "#ff6c60",
+        "editor.diff_hunk.deleted.hollow_background": "#00000000",
+        "editor.diff_hunk.deleted.hollow_border": "#ff6c60",
+        "version_control.added": "#a8ff60",
+        "version_control.deleted": "#ff6c60",
+        "version_control.modified": "#ff73fd",
+        "version_control.renamed": "#96cbfe",
+        "version_control.conflict": "#ea7221",
+        "version_control.ignored": "#6c6c66",
+        "version_control.word_added": "#a8ff6040",
+        "version_control.word_deleted": "#ff6c6040",
+        "version_control.conflict_marker.ours": "#a8ff601a",
+        "version_control.conflict_marker.theirs": "#96cbfe1a",
+        "accents": [
+          "#96cbfe",
+          "#a8ff60",
+          "#ffffb6",
+          "#ff73fd",
+          "#ff6c60",
+          "#c6c5fe"
+        ],
+        "debugger.accent": "#ffffff",
+        "vim.normal.background": "#96cbfe",
+        "vim.normal.foreground": "#1e1e1e",
+        "vim.insert.background": "#a8ff60",
+        "vim.insert.foreground": "#1e1e1e",
+        "vim.replace.background": "#ff6c60",
+        "vim.replace.foreground": "#1e1e1e",
+        "vim.visual.background": "#ff73fd",
+        "vim.visual.foreground": "#1e1e1e",
+        "vim.visual_line.background": "#ff73fd",
+        "vim.visual_line.foreground": "#1e1e1e",
+        "vim.visual_block.background": "#ff73fd",
+        "vim.visual_block.foreground": "#1e1e1e",
+        "vim.helix_normal.background": "#96cbfe",
+        "vim.helix_normal.foreground": "#1e1e1e",
+        "vim.helix_select.background": "#ff73fd",
+        "vim.helix_select.foreground": "#1e1e1e",
+        "vim.yank.background": "#ffffb64d",
+        "vim.helix_jump_label.foreground": "#ff6c60"
       }
     }
   ]

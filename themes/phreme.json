@@ -158,6 +158,16 @@
             "cursor": "#c4a7e7",
             "background": "#c4a7e733",
             "selection": "#c4a7e74d"
+          },
+          {
+            "cursor": "#ea9a97",
+            "background": "#ea9a9733",
+            "selection": "#ea9a974d"
+          },
+          {
+            "cursor": "#3e8fb0",
+            "background": "#3e8fb033",
+            "selection": "#3e8fb04d"
           }
         ],
         "syntax": {
@@ -292,8 +302,84 @@
           },
           "variant": {
             "color": "#c4a7e7"
+          },
+          "type.builtin": {
+            "color": "#9ccfd8"
+          },
+          "function.method": {
+            "color": "#ea9a97"
+          },
+          "variable.member": {
+            "color": "#9ccfd8"
+          },
+          "variable.parameter": {
+            "color": "#e0def4"
           }
-        }
+        },
+        "terminal.ansi.background": "#00000080",
+        "terminal.ansi.dim_black": "#100e15",
+        "terminal.ansi.dim_red": "#a44d66",
+        "terminal.ansi.dim_green": "#6d9097",
+        "terminal.ansi.dim_yellow": "#ac8753",
+        "terminal.ansi.dim_blue": "#2b647b",
+        "terminal.ansi.dim_magenta": "#8974a1",
+        "terminal.ansi.dim_cyan": "#a36b69",
+        "terminal.ansi.dim_white": "#9c9baa",
+        "panel.indent_guide": "#6e6a863d",
+        "panel.indent_guide_active": "#908caa66",
+        "panel.indent_guide_hover": "#908caa66",
+        "editor.document_highlight.bracket_background": "#9ccfd826",
+        "pane_group.border": "#44415a66",
+        "border.disabled": "#56526e66",
+        "title_bar.inactive_background": "#000000b8",
+        "drop_target.border": "#c4a7e799",
+        "element.selection_background": "#393547dd",
+        "panel.overlay_background": "#000000d9",
+        "panel.overlay_hover": "#1c1a27dd",
+        "editor.hover_line_number": "#e0def4",
+        "editor.code_lens.foreground": "#908caa",
+        "editor.debugger_active_line.background": "#1c1a2766",
+        "search.active_match_background": "#f6c1774d",
+        "scrollbar.thumb.active_background": "#908caa80",
+        "minimap.thumb.background": "#6e6a8666",
+        "minimap.thumb.hover_background": "#908caa80",
+        "minimap.thumb.active_background": "#908caa80",
+        "minimap.thumb.border": "#00000000",
+        "editor.diff_hunk.added.background": "#9ccfd826",
+        "editor.diff_hunk.added.hollow_background": "#00000000",
+        "editor.diff_hunk.added.hollow_border": "#9ccfd880",
+        "editor.diff_hunk.deleted.background": "#eb6f9226",
+        "editor.diff_hunk.deleted.hollow_background": "#00000000",
+        "editor.diff_hunk.deleted.hollow_border": "#eb6f9280",
+        "version_control.added": "#9ccfd8",
+        "version_control.deleted": "#eb6f92",
+        "version_control.modified": "#f6c177",
+        "version_control.renamed": "#c4a7e7",
+        "version_control.conflict": "#f6c177",
+        "version_control.ignored": "#6e6a86",
+        "version_control.word_added": "#9ccfd840",
+        "version_control.word_deleted": "#eb6f9240",
+        "version_control.conflict_marker.ours": "#9ccfd81a",
+        "version_control.conflict_marker.theirs": "#3e8fb01a",
+        "debugger.accent": "#c4a7e7",
+        "vim.normal.background": "#3e8fb0",
+        "vim.normal.foreground": "#191720",
+        "vim.insert.background": "#9ccfd8",
+        "vim.insert.foreground": "#191720",
+        "vim.replace.background": "#eb6f92",
+        "vim.replace.foreground": "#191720",
+        "vim.visual.background": "#c4a7e7",
+        "vim.visual.foreground": "#191720",
+        "vim.visual_line.background": "#c4a7e7",
+        "vim.visual_line.foreground": "#191720",
+        "vim.visual_block.background": "#c4a7e7",
+        "vim.visual_block.foreground": "#191720",
+        "vim.helix_normal.background": "#3e8fb0",
+        "vim.helix_normal.foreground": "#191720",
+        "vim.helix_select.background": "#c4a7e7",
+        "vim.helix_select.foreground": "#191720",
+        "vim.yank.background": "#f6c1774d",
+        "vim.helix_jump_label.foreground": "#eb6f92"
       }
     }
   ]
